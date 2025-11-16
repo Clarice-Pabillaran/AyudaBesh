@@ -60,7 +60,7 @@ export default function SignupPage() {
   };
 
   return (
-    <div className="desktop">
+    <div className="signup-desktop">
       <div className="signup-container">
         <form className="signup-form" onSubmit={handleSubmit}>
           <h2>Create Your Account</h2>
@@ -159,7 +159,7 @@ export default function SignupPage() {
             {loading ? "Creating account..." : "Sign Up"}
           </button>
 
-          <div className="links">
+          <div className="signup-links">
             Already have an account? <Link href="/login">Log in</Link>
           </div>
         </form>
